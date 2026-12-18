@@ -21,9 +21,9 @@ A identidade de cada extensão fica em `src/<nome>/<nome>-identity.json` e o bui
 
 ## Registro
 
-| Pasta | Baseada em | ID | Versão |
-| --- | --- | --- | --- |
-| [noctis](noctis/README.md) | Dark Reader 4.9.135 (MIT) | `knhbfkhkepphmoplahjlhlallggiipeb` | 1.0.0 |
+| Pasta | Baseada em | ID | Versão | GitHub |
+| --- | --- | --- | --- | --- |
+| [noctis](noctis/README.md) | Dark Reader 4.9.135 (MIT) | `knhbfkhkepphmoplahjlhlallggiipeb` | 1.0.0 | [Ep3rii/noctis](https://github.com/Ep3rii/noctis) (público) |
 
 ## Repositórios
 
