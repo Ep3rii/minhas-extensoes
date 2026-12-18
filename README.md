@@ -1,29 +1,33 @@
 # Minhas extensões
 
-Versões pessoais de extensões do Chrome, com melhorias para uso próprio.
+Releituras próprias de extensões do Chrome, para uso local.
 
 ## Convenção de identificação
 
-Toda extensão desta pasta segue estas regras, para nunca ser confundida com a original:
+Cada extensão desta pasta é um produto próprio, que não pode ser confundido com a extensão em que se baseou:
 
 | Onde | Regra | Exemplo |
 | --- | --- | --- |
-| Pasta | `<nome-da-original>-pessoal` | `dark-reader-pessoal/` |
-| Nome no Chrome | `<Nome original> Pessoal` | `Dark Reader Pessoal` |
-| Nome em builds de debug | sufixo ` (Debug)` | `Dark Reader Pessoal (Debug)` |
-| `version_name` | `<versão upstream>-pessoal.<n>` | `4.9.135-pessoal.1` |
-| Ícone | selo laranja com "P" no canto inferior direito | — |
+| Nome | nome próprio, sem a marca original | `Noctis` |
+| Pasta | nome próprio em minúsculas | `noctis/` |
+| Nome em builds de debug | sufixo `(Debug)` após o nome | `Noctis (Debug)` |
+| Versão | numeração própria, a partir de `1.0.0` | `1.0.0` |
+| Ícone e logotipo | desenho próprio | lua crescente |
 | ID | fixo e próprio, definido pela chave pública no manifest (`key`) | — |
-| Descrição | termina com "Não é a versão oficial." | — |
-| Atualização automática | sem `update_url`: o Chrome nunca a substitui pela oficial | — |
+| Projeto original | sem remote no git, sem atualização automática, sem chamadas de rede aos servidores dele | — |
+| Licença | aviso de copyright original preservado em `LICENSE` | — |
 
-Os arquivos que dão identidade à extensão ficam em `src/personal/` e `tasks/personal/` de cada projeto.
+A identidade de cada extensão fica em `src/<nome>/<nome>-identity.json` e o build dela em `tasks/<nome>/`. Um teste de independência garante que a marca e os servidores do projeto original não voltem ao código.
 
 ## Registro
 
-| Pasta | Original (ID na Web Store) | ID da versão pessoal | Base |
+| Pasta | Baseada em | ID | Versão |
 | --- | --- | --- | --- |
-| [dark-reader-pessoal](dark-reader-pessoal/PESSOAL.md) | Dark Reader (`eimadpbcbfnmbkopoojfekhnkhdbieeh`) | `knhbfkhkepphmoplahjlhlallggiipeb` | v4.9.135 |
+| [noctis](noctis/README.md) | Dark Reader 4.9.135 (MIT) | `knhbfkhkepphmoplahjlhlallggiipeb` | 1.0.0 |
+
+## Repositórios
+
+Este repositório guarda só as regras comuns. Cada extensão é um repositório git próprio dentro da sua pasta, ignorado aqui.
 
 ## Qualidade
 
